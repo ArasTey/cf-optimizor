@@ -80,6 +80,10 @@ html[data-theme=light] .bp,html[data-theme=light] .bp:hover{color:#fff}
 #ech-dl{color:var(--cy)}#ech-dl:hover{background:var(--cy0);border-color:var(--cy1);color:var(--cy)}
 #ech-jsonBtn{color:var(--vi)}#ech-jsonBtn:hover{background:var(--vi0);border-color:var(--vi1);color:var(--vi)}
 #ech-rst{color:var(--am)}#ech-rst:hover{background:var(--am0);border-color:var(--am1);color:var(--am)}
+#dm-pst{color:var(--bl)}#dm-pst:hover{background:var(--bl0);border-color:var(--bl1);color:var(--bl)}
+#dm-fbt{color:var(--vi)}#dm-fbt:hover{background:var(--vi0);border-color:var(--vi1);color:var(--vi)}
+#dm-clr,#dm-crs{color:var(--rd)}#dm-clr:hover,#dm-crs:hover{background:var(--rd0);border-color:var(--rd1);color:var(--rd)}
+#dm-dl{color:var(--cy)}#dm-dl:hover{background:var(--cy0);border-color:var(--cy1);color:var(--cy)}
 .b[disabled]{opacity:.38;pointer-events:none}
 .b.ok{color:#04120c!important;background:var(--ac)!important;border-color:var(--ac)!important}
 .b.no{color:var(--rd)!important;border-color:var(--rd1)!important;background:var(--rd0)!important}
@@ -90,6 +94,11 @@ html[data-theme=light] .b.ok{color:#fff!important}
 #inp{min-height:150px}
 #inp::placeholder{font-family:var(--sans);font-size:12.8px;color:var(--tx3);unicode-bidi:plaintext;direction:rtl;text-align:right}
 #ech-inp{min-height:140px}
+#dm-inp{min-height:130px}
+#dm-inp::placeholder{font-family:var(--sans);font-size:12.8px;color:var(--tx3);unicode-bidi:plaintext;direction:rtl;text-align:right}
+#dm-out{min-height:150px;border-color:var(--ac1)}
+#dm-val,#dm-adr{direction:ltr;text-align:left}
+.in[disabled]{opacity:.45;cursor:not-allowed}
 #ech-inp::placeholder{font-family:var(--sans);font-size:12.8px;color:var(--tx3);unicode-bidi:plaintext;direction:rtl;text-align:right}
 #out{min-height:180px;border-color:var(--ac1)}
 #ech-out{min-height:180px;border-color:var(--ac1)}
@@ -164,33 +173,15 @@ body.os-ios .app-col:not(.ios-col){display:none}
 .lk a.gh-lk:hover{color:#9ca3af}
 .lk a.zeus-lk{color:#f59e0b}
 .lk a.zeus-lk:hover{color:#fbbf24}
-#notice-overlay{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.7);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:20px;opacity:1;transition:opacity .3s ease}
-#notice-overlay.hidden{opacity:0;pointer-events:none}
-.notice-card{background:var(--s1);border:1px solid var(--ln2);border-radius:var(--r);box-shadow:var(--sh);padding:28px 24px;max-width:480px;width:100%;text-align:center;color:var(--tx)}
-.notice-icon{font-size:48px;margin-bottom:12px}
-.notice-card h3{font-size:20px;margin-bottom:12px;color:var(--ac)}
-.notice-card p{font-size:14.5px;line-height:1.8;margin-bottom:8px;color:var(--tx2)}
-.notice-card p b{color:var(--tx)}
-.notice-sub{font-size:13px;color:var(--tx3)}
-.notice-card .b{margin-top:16px}
-@media(min-width:640px){.wrap{padding:28px 24px 64px;gap:16px}.panel{gap:16px}.sec,.feat,.guide{padding:20px 22px}.ah{padding:17px 20px}.inr{padding:17px 20px 20px}.g2{grid-template-columns:1fr 1fr;gap:16px}.qk{grid-template-columns:1fr 1fr}.app-grid{grid-template-columns:1fr 1fr 1fr}#inp{min-height:170px}#out{min-height:210px}#ech-inp{min-height:160px}.bt h1{font-size:20px}}
+@media(min-width:640px){.wrap{padding:28px 24px 64px;gap:16px}.panel{gap:16px}.sec,.feat,.guide{padding:20px 22px}.ah{padding:17px 20px}.inr{padding:17px 20px 20px}.g2{grid-template-columns:1fr 1fr;gap:16px}.qk{grid-template-columns:1fr 1fr}.app-grid{grid-template-columns:1fr 1fr 1fr}#inp{min-height:170px}#out{min-height:210px}#ech-inp{min-height:160px}#dm-inp{min-height:150px}#dm-out{min-height:170px}.bt h1{font-size:20px}}
 @media(min-width:900px){.wrap{padding:34px 28px 72px}.sec,.feat,.guide{padding:22px 24px}#inp{min-height:190px}#out{min-height:240px}#ech-inp{min-height:180px}}
-@media(max-width:430px){.wrap{padding:16px 13px 46px;gap:12px}.panel{gap:12px}.sec,.feat,.guide{padding:15px}.ah{padding:14px 15px}.inr{padding:15px}.bl{width:100%}.at small{display:none}.bt h1{font-size:17px}.tab{font-size:12.5px;padding:0 10px;gap:6px}.tab svg{width:14px;height:14px}}
+@media(max-width:430px){.tab{min-width:0}.wrap{padding:16px 13px 46px;gap:12px}.panel{gap:12px}.sec,.feat,.guide{padding:15px}.ah{padding:14px 15px}.inr{padding:15px}.bl{width:100%}.at small{display:none}.bt h1{font-size:17px}.tab{font-size:12.5px;padding:0 10px;gap:6px}.tab svg{width:14px;height:14px}}
+@media(max-width:380px){.tab svg{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
 <div class="bgw"><i></i><i></i></div>
-
-<div id="notice-overlay">
-  <div class="notice-card">
-    <div class="notice-icon">⚠️</div>
-    <h3>توجه</h3>
-    <p>لطفاً ابتدا <b>آموزش اپ‌ها</b> و <b>کانال</b> را مطالعه کنید.<br>اگر مشکل حل نشد، به <b>پشتیبانی</b> پیام دهید.</p>
-    <p class="notice-sub">استار ⭐ فراموش نشه</p>
-    <button class="b bp" id="notice-close">متوجه شدم</button>
-  </div>
-</div>
 
 <div class="wrap">
 
@@ -214,6 +205,10 @@ body.os-ios .app-col:not(.ios-col){display:none}
     <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9.5 12l1.7 1.7 3.3-3.4"/></svg>
     تبدیل به ECH
   </button>
+  <button class="tab" type="button" data-tab="dial" role="tab" aria-selected="false">
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
+    Dial Mode
+  </button>
 </nav>
 
 <div class="panel" data-panel="opt">
@@ -223,7 +218,7 @@ body.os-ios .app-col:not(.ios-col){display:none}
     <span class="lg" id="lg"><img src="https://github.com/patterniha.png?size=200" alt="patterniha" loading="lazy" onerror="this.remove();document.getElementById('lg').textContent='P'"></span>
     <span class="ft2">
       <b><span id="appName">PattNG</span> &nbsp;<span class="ver loading" id="ver">بررسی نسخه…</span></b>
-      <small>ساخت <b>patterniha</b> — تنها نسخه‌ای که <code>cs</code> و <code>fm</code> پشتیبانی می‌کند</small>
+      <small>ساخت <b>patterniha</b></small>
     </span>
   </div>
   <div class="fa2">
@@ -358,6 +353,7 @@ body.os-ios .app-col:not(.ios-col){display:none}
   <textarea class="ta" id="out" spellcheck="false" readonly></textarea>
 </section>
 
+
 <div class="qk">
   <a class="qc" href="https://t.me/ZEUS_PANEL_BOT" target="_blank" rel="noopener">
     <span class="qi"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0011 17c1.38 0 2.5-1.12 2.5-2.5 0-1.5-1-2.5-2-3.5s-2-2-2-3.5A3.5 3.5 0 0113 4c0 2-1.5 3-2 4.5-.5 1.5 1 3 2.5 3s2.5-1 2.5-2.5c0-.5-.17-1-.5-1.5"/></svg></span>
@@ -386,6 +382,7 @@ body.os-ios .app-col:not(.ios-col){display:none}
       <b>اندروید</b>
       <ul>
         <li><a href="https://github.com/patterniha/PattNG/releases/latest" target="_blank" rel="noopener">PattNG</a></li>
+        <li><a href="https://github.com/ArasTey/ArasClient/releases/latest" target="_blank" rel="noopener">ArasClient</a></li>
         <li><a href="https://github.com/2dust/v2rayNG/releases/latest" target="_blank" rel="noopener">v2rayNG</a></li>
         <li><a href="https://play.google.com/store/apps/details?id=com.v2raytun.android" target="_blank" rel="noopener">V2rayTun</a></li>
       </ul>
@@ -517,6 +514,92 @@ cloudflare-ech.com+udp://8.8.8.8</textarea>
 </div>
 
 </div><!-- /panel ech -->
+
+<div class="panel" data-panel="dial" hidden>
+
+<div class="card pv" style="border-color: var(--bl1); background: var(--bl0);">
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
+  <div><b>Dial Mode</b><span>پارامتر <code>dialMode</code> و آدرس سرور کانفیگ‌های VLESS را تغییر بده. بقیهٔ پارامترها و نام کانفیگ همان می‌ماند.</span></div>
+</div>
+
+<section class="card sec" id="dm-dz">
+  <div class="st">
+    <span class="si"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg></span>
+    <h2>کانفیگ‌های ورودی</h2>
+    <span class="cnt" id="dm-cnt">۰ خط</span>
+    <div class="acts">
+      <button class="b bs" id="dm-pst" type="button"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> چسباندن</button>
+      <button class="b bs" id="dm-fbt" type="button"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg> فایل</button>
+      <button class="b bs" id="dm-clr" type="button"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 01-2 2H8a2 2 0 01-2-2L5 6"/><path d="M10 11v6M14 11v6"/></svg> پاک کردن</button>
+    </div>
+  </div>
+  <textarea class="ta" id="dm-inp" spellcheck="false" placeholder="کانفیگ vless:// یا لینک ساب — هر مورد در یک خط"></textarea>
+  <input type="file" id="dm-fin" accept=".txt,.json,.conf,.list,text/plain,application/json" hidden>
+  <div class="g2">
+    <div class="f">
+      <label class="lb" for="dm-mode">عملیات</label>
+      <div class="sw">
+        <select class="in" id="dm-mode">
+          <option value="set">تنظیم / جایگزینی</option>
+          <option value="add">فقط اگر وجود ندارد</option>
+          <option value="remove">حذف پارامتر</option>
+        </select>
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+      </div>
+      <span class="hint" id="dm-mh"></span>
+    </div>
+    <div class="f">
+      <label class="lb" for="dm-val">مقدار &nbsp;<code>dialMode</code></label>
+      <input class="in" id="dm-val" spellcheck="false" autocomplete="off" value="Decoy222.auto.chatgpt.com" placeholder="Decoy222.auto.example.com">
+      <span class="hint">بدون فاصله. مثال: <code>Decoy222.auto.example.com</code></span>
+    </div>
+    <div class="f">
+      <label class="lb" for="dm-amode">آدرس سرور</label>
+      <div class="sw">
+        <select class="in" id="dm-amode">
+          <option value="auto">خودکار</option>
+          <option value="keep">بدون تغییر</option>
+          <option value="dial">همان دامنهٔ Dial</option>
+          <option value="custom">آدرس دلخواه</option>
+        </select>
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+      </div>
+      <span class="hint" id="dm-ah"></span>
+    </div>
+    <div class="f">
+      <label class="lb" for="dm-adr">آدرس دلخواه <span class="opt">دامنه یا IP</span></label>
+      <input class="in" id="dm-adr" spellcheck="false" autocomplete="off" placeholder="domain.com">
+      <span class="hint">فقط برای «آدرس دلخواه». اگر کانفیگ <code>sni</code> یا <code>host</code> نداشته باشد، از آدرس قبلی پر می‌شود تا اتصال قطع نشود.</span>
+    </div>
+  </div>
+  <div class="row">
+    <span class="nt"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg> فقط vless:// تغییر می‌کند، بقیه همان‌طور رد می‌شوند</span>
+    <button class="b bp bl" id="dm-go" type="button"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg> اعمال Dial Mode</button>
+  </div>
+</section>
+
+<section class="card sec" id="dm-res" hidden>
+  <div class="st">
+    <span class="si"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></span>
+    <h2>خروجی</h2>
+    <span class="cnt" id="dm-ocnt">۰ کانفیگ</span>
+    <div class="acts">
+      <button class="b bs bp" id="dm-cpy" type="button" disabled><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> کپی همه</button>
+      <button class="b bs" id="dm-dl" type="button" disabled><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> دانلود TXT</button>
+      <button class="b bs" id="dm-crs" type="button"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 01-2 2H8a2 2 0 01-2-2L5 6"/><path d="M10 11v6M14 11v6"/></svg> پاک کردن</button>
+    </div>
+  </div>
+  <p class="sum" id="dm-sum">—</p>
+  <div class="errs" id="dm-errs"></div>
+  <textarea class="ta" id="dm-out" spellcheck="false" readonly></textarea>
+</section>
+
+<div class="card pv">
+  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+  <div><b>آدرس خودکار</b><span>برای دامنه‌های Dial شناخته‌شده، آدرس به IP مخصوص همان دامنه تغییر می‌کند و بقیه دست نمی‌خورند. نتیجه را زیر «آدرس سرور» می‌بینی. برای بقیه از «همان دامنهٔ Dial» یا «آدرس دلخواه» استفاده کن.</span></div>
+</div>
+
+</div><!-- /panel dial -->
 
 <footer class="foot">
   <p class="dev" dir="ltr">Developed by <a href="https://t.me/imArasTey" target="_blank" rel="noopener" class="dev-link">ArasTey</a> With ☕️</p>
@@ -668,12 +751,19 @@ function pickWindowsAsset(assets){
   return a;
 }
 function pickAndroidAsset(assets){
-  var a=null;var list=assets||[];
-  list.forEach(function(x){if(!a&&/\.apk$/i.test(x.name)&&/arm64-v8a/i.test(x.name))a=x;});
-  if(!a)list.forEach(function(x){if(!a&&/\.apk$/i.test(x.name)&&!/x86|armeabi/i.test(x.name))a=x;});
-  if(!a)list.forEach(function(x){if(!a&&/\.apk$/i.test(x.name))a=x;});
-  if(!a)list.forEach(function(x){if(!a&&/\.(aab)$/i.test(x.name))a=x;});
-  return a;
+  var apks=(assets||[]).filter(function(x){return /\.apk$/i.test(x.name);});
+  var std=apks.filter(function(x){return !/fdroid/i.test(x.name);});
+  var pools=std.length?[std,apks]:[apks];
+  var tests=[/arm64-v8a/i,/universal/i];
+  for(var i=0;i<pools.length;i++){
+    for(var j=0;j<tests.length;j++){
+      var f=pools[i].filter(function(x){return tests[j].test(x.name);})[0];
+      if(f) return f;
+    }
+    var g=pools[i].filter(function(x){return !/x86|armeabi/i.test(x.name);})[0]||pools[i][0];
+    if(g) return g;
+  }
+  return (assets||[]).filter(function(x){return /\.aab$/i.test(x.name);})[0]||null;
 }
 var DL_ICON='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>';
 function setDownloadBtn(href,label){
@@ -681,7 +771,7 @@ function setDownloadBtn(href,label){
   if(href)dlBtn.href=href;
   dlBtn.innerHTML=DL_ICON+' '+label;
 }
-function setVer(txt){var v=$('ver');if(!v)return;v.textContent=txt;v.classList.remove('loading');}
+function setVer(txt){var v=$('ver');if(!v)return;if(!txt){v.style.display='none';return;}v.textContent=txt;v.classList.remove('loading');}
 function applyOS(){
   var os=detectOS();
   document.body.classList.add('os-'+os);
@@ -695,7 +785,7 @@ function applyOS(){
       var tag=d.tag_name||'latest';var asset=pickWindowsAsset(d.assets);
       setVer(tag);
       setDownloadBtn(asset?asset.browser_download_url:(d.html_url||PATTN_LATEST),'دانلود PattN '+tag);
-    }).catch(function(){setVer('ناموجود');setDownloadBtn(PATTN_LATEST,'دانلود PattN (ویندوز)');});
+    }).catch(function(){setVer('');setDownloadBtn(PATTN_LATEST,'دانلود PattN (ویندوز)');});
     fetchPattNLatest();
   }else if(os==='android'){
     if(appName)appName.textContent='PattNG';
@@ -705,7 +795,7 @@ function applyOS(){
       var tag=d.tag_name||'latest';var asset=pickAndroidAsset(d.assets);
       setVer(tag);
       setDownloadBtn(asset?asset.browser_download_url:(d.html_url||PATTNG_LATEST),'دانلود PattNG '+tag);
-    }).catch(function(){setVer('ناموجود');setDownloadBtn(PATTNG_LATEST,'دانلود PattNG (اندروید)');});
+    }).catch(function(){setVer('');setDownloadBtn(PATTNG_LATEST,'دانلود PattNG (اندروید)');});
   }else if(os==='ios'){
     if(appName)appName.textContent='Streisand';
     if(infoTitle)infoTitle.textContent='iOS';
@@ -719,7 +809,7 @@ function applyOS(){
       var tag=d.tag_name||'latest';var asset=pickAndroidAsset(d.assets);
       setVer(tag);
       setDownloadBtn(asset?asset.browser_download_url:(d.html_url||PATTNG_LATEST),'دانلود PattNG '+tag);
-    }).catch(function(){setVer('ناموجود');setDownloadBtn(PATTNG_LATEST,'دانلود PattNG');});
+    }).catch(function(){setVer('');setDownloadBtn(PATTNG_LATEST,'دانلود PattNG');});
   }
 }
 function fetchPattNLatest(){
@@ -1149,7 +1239,6 @@ var st=loadSettings();
 adr.value=st.adr;fp.value=st.fp;cs.value=st.cs;fm.value=st.fm;
 $('yr').textContent=fa(new Date().getFullYear());
 applyOS();
-$('notice-close').addEventListener('click',function(){$('notice-overlay').classList.add('hidden');});
 function getOpts(){return{adr:adr.value.trim(),fp:fp.value,cs:cs.value.trim()||DEF.cs,fm:fm.value.trim()||DEF.fm};}
 function persist(){saveSettings(getOpts());}
 function validateFm(){
@@ -1859,6 +1948,303 @@ jsonBtn.addEventListener('click',function(){
       flash(echJsonBtn,'حالت عادی');
     }
     echRes.scrollIntoView({behavior:'smooth',block:'nearest'});
+  });
+})();
+
+
+
+/* ===== [dial] Dial Mode ===== */
+(function(){
+  var dmInp=$('dm-inp'),dmCnt=$('dm-cnt'),dmMode=$('dm-mode'),dmVal=$('dm-val'),dmMh=$('dm-mh'),
+      dmAmode=$('dm-amode'),dmAdr=$('dm-adr'),dmAh=$('dm-ah'),
+      dmGo=$('dm-go'),dmDz=$('dm-dz'),dmRes=$('dm-res'),dmOut=$('dm-out'),dmSum=$('dm-sum'),
+      dmErrs=$('dm-errs'),dmOcnt=$('dm-ocnt'),dmCpy=$('dm-cpy'),dmDl=$('dm-dl');
+  var DM_LS_KEY='vpn_dm_prefs_v1',DM_PARAM='dialMode';
+  // دامنهٔ Dial ← آدرس پیش‌فرض
+  var DM_ADDR_MAP={'chatgpt.com':'188.114.99.0'};
+  var DM_METHODS=['hello','clienthello','swap','fullhello','hex','get','post','embed'];
+  var DM_HINTS={
+    set:'اگر dialMode داشته باشد عوض می‌شود، وگرنه اضافه می‌شود. هیچ‌وقت دوبار نمی‌آید.',
+    add:'فقط به کانفیگ‌هایی اضافه می‌شود که dialMode ندارند.',
+    remove:'dialMode از همهٔ کانفیگ‌ها برداشته می‌شود.'
+  };
+  var dmOutput='',dmRunning=false,dmToken=null,dmGoHtml=dmGo.innerHTML,dmFlashT=null;
+  function dmFlash(t){
+    if(dmRunning) return;
+    clearTimeout(dmFlashT);
+    dmGo.textContent=t;dmGo.classList.add('no');dmGo.classList.remove('bp');
+    dmFlashT=setTimeout(function(){
+      if(dmRunning) return;
+      dmGo.innerHTML=dmGoHtml;dmGo.classList.remove('no');dmGo.classList.add('bp');
+    },1400);
+  }
+
+  // Decoy222.[strict.][method.][drop.]<name> ← name
+  function decoyDomain(v){
+    var ents=String(v||'').split(';');
+    for(var n=0;n<ents.length;n++){
+      var e=ents[n].trim();
+      if(e.indexOf('Decoy222.')!==0) continue;
+      var t=e.slice(9).split('.'),i=0;
+      if(t[i]==='strict') i++;
+      if(DM_METHODS.indexOf(t[i])>=0){
+        if(t[i]==='hex') return '';
+        if(t.length-i-1>=2) i++;
+      }
+      if(t.length-i-1>=1&&(/^(auto|ipopt|md5)$/.test(t[i])||/^\d+$/.test(t[i]))) i++;
+      var name=t.slice(i).join('.').toLowerCase();
+      if(/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(name)&&!/^\d+(\.\d+){3}$/.test(name)) return name;
+      return '';
+    }
+    return '';
+  }
+  function isIp(h){return /^\d{1,3}(\.\d{1,3}){3}$/.test(h)||h.charAt(0)==='[';}
+  function normAddr(a){
+    a=String(a||'').trim();
+    if(!a) return '';
+    if(/^[0-9a-fA-F:]+$/.test(a)&&a.indexOf(':')>=0&&/^[0-9a-fA-F:]{2,39}$/.test(a)) return '['+a+']';
+    if(/^\[[0-9a-fA-F:]{2,39}\]$/.test(a)) return a;
+    if(/^\d+(\.\d+)*$/.test(a)){
+      var o=a.split('.');
+      return o.length===4&&o.every(function(x){return x.length<=3&&+x<=255;})?a:'';
+    }
+    if(a.length>253) return '';
+    return /^([A-Za-z0-9]([A-Za-z0-9-]{0,61}[A-Za-z0-9])?)(\.[A-Za-z0-9]([A-Za-z0-9-]{0,61}[A-Za-z0-9])?)*$/.test(a)?a:'';
+  }
+  function resolveAddr(amode,custom,dialVal){
+    if(amode==='keep') return '';
+    if(amode==='custom') return custom;
+    var dom=decoyDomain(dialVal);
+    if(!dom) return '';
+    if(amode==='dial') return dom;
+    for(var k in DM_ADDR_MAP){
+      if(Object.prototype.hasOwnProperty.call(DM_ADDR_MAP,k)&&(dom===k||dom.slice(-k.length-1)==='.'+k)) return DM_ADDR_MAP[k];
+    }
+    return '';
+  }
+
+  function loadPrefs(){
+    try{
+      var o=JSON.parse(localStorage.getItem(DM_LS_KEY)||'null');
+      if(o&&typeof o==='object'){
+        if(DM_HINTS[o.mode]) dmMode.value=o.mode;
+        if(typeof o.val==='string'&&o.val) dmVal.value=o.val;
+        if(/^(auto|keep|dial|custom)$/.test(o.amode)) dmAmode.value=o.amode;
+        if(typeof o.adr==='string') dmAdr.value=o.adr;
+      }
+    }catch(e){}
+  }
+  function savePrefs(){try{localStorage.setItem(DM_LS_KEY,JSON.stringify({mode:dmMode.value,val:dmVal.value,amode:dmAmode.value,adr:dmAdr.value}));}catch(e){}}
+  function syncUi(){
+    var m=dmMode.value,am=dmAmode.value;
+    dmMh.textContent=DM_HINTS[m]||'';
+    dmVal.disabled=m==='remove';
+    dmAdr.disabled=am!=='custom';
+    var dom=m==='remove'?'':decoyDomain(dmVal.value.trim());
+    var t='';
+    if(am==='keep') t='آدرس همان می‌ماند.';
+    else if(am==='custom') t='آدرس همهٔ کانفیگ‌ها همین می‌شود.';
+    else if(m==='remove') t='در حالت حذف، آدرس عوض نمی‌شود.';
+    else if(!dom) t=am==='dial'?'در مقدار dialMode دامنه‌ای پیدا نشد.':'هنوز دامنه‌ای تشخیص داده نشد؛ آدرس همان می‌ماند.';
+    else{
+      var a=resolveAddr(am,'',dmVal.value.trim());
+      t='دامنه: '+dom+(a?' ← آدرس: '+a:' — آدرس همان می‌ماند');
+    }
+    dmAh.textContent=t;
+  }
+  function updateCount(){
+    var n=dmInp.value.split(/\r?\n/).filter(function(l){return l.trim();}).length;
+    dmCnt.textContent=fa(n)+' خط';
+  }
+  function setBtns(en){dmCpy.disabled=dmDl.disabled=!en;}
+  function clearOutput(){
+    dmOut.value='';dmErrs.innerHTML='';dmSum.textContent='—';dmOcnt.textContent='۰ کانفیگ';
+    dmRes.hidden=true;setBtns(false);dmOutput='';
+  }
+
+  // query خام ویرایش می‌شود تا بقیهٔ پارامترها دست نخورند
+  function dmApply(line,o){
+    var l=String(line||'').trim();
+    if(!/^vless:\/\//i.test(l)){
+      if(PROTO_START.test(l)) return {out:l,kind:'pass'};
+      throw new Error('پروتکل ناشناخته');
+    }
+    var hi=l.indexOf('#',8),frag=hi>=0?l.slice(hi+1):'',rest=hi>=0?l.slice(8,hi):l.slice(8);
+    var qi=rest.indexOf('?'),body0=qi>=0?rest.slice(0,qi):rest,q0=qi>=0?rest.slice(qi+1):'';
+    var at0=body0.lastIndexOf('@');
+    if(at0<0) throw new Error('@ وجود ندارد');
+    if(!UUID_RE.test(dec(body0.slice(0,at0)).trim())) throw new Error('UUID نامعتبر');
+    var hp=parseAuth(body0.slice(at0+1).trim());
+    var v={host:hp.host,port:hp.port};
+    var s={body:body0,q:q0,frag:frag};
+    var parts=s.q?s.q.split('&'):[];
+    function keyOf(p){var i=p.indexOf('=');return dec(i<0?p:p.slice(0,i)).toLowerCase();}
+    function valOf(p){var i=p.indexOf('=');return i<0?'':dec(p.slice(i+1));}
+    var had=0,firstVal=null,mode=o.mode;
+    parts.forEach(function(p){
+      if(keyOf(p)===DM_PARAM.toLowerCase()){if(!had)firstVal=valOf(p);had++;}
+    });
+    var dialChanged,kind;
+    if(mode==='remove'){dialChanged=had>0;kind='removed';}
+    else if(mode==='add'){dialChanged=had!==1;kind=had?'replaced':'added';}
+    else{dialChanged=had!==1||firstVal!==o.val;kind=had?'replaced':'added';}
+    var finalVal=mode==='remove'?'':(mode==='add'&&had?firstVal:o.val);
+    var newHost=(mode==='remove'&&o.amode!=='custom')?'':resolveAddr(o.amode,o.adr,finalVal);
+    var addrChanged=!!newHost&&newHost.toLowerCase()!==v.host.toLowerCase();
+    if(!dialChanged&&!addrChanged) return {out:l,kind:'same'};
+    var kept=parts.slice();
+    if(dialChanged){
+      kept=[];var placed=false,enc=DM_PARAM+'='+encodeURIComponent(o.val);
+      parts.forEach(function(p){
+        if(keyOf(p)===DM_PARAM.toLowerCase()){
+          if(mode==='remove'||placed) return;
+          placed=true;kept.push(mode==='add'?p:enc);
+        }else kept.push(p);
+      });
+      if(mode!=='remove'&&!placed) kept.push(enc);
+    }
+    var body=s.body;
+    if(addrChanged){
+      var a=body.lastIndexOf('@');
+      body=body.slice(0,a+1)+newHost+(v.port?':'+v.port:'');
+      if(!isIp(v.host)){
+        var info={},typ='',sec='';
+        kept.forEach(function(p,i){var k=keyOf(p);info[k]={i:i,v:valOf(p)};if(k==='type')typ=valOf(p).toLowerCase();if(k==='security')sec=valOf(p).toLowerCase();});
+        var fill=function(key){
+          var e=info[key];
+          if(e&&e.v) return;
+          var item=key+'='+encodeURIComponent(v.host);
+          if(e) kept[e.i]=item; else kept.push(item);
+        };
+        if((sec==='tls'||sec==='xtls')&&!(info.peer&&info.peer.v)) fill('sni');
+        if(/^(ws|httpupgrade|xhttp|splithttp|h2|http)$/.test(typ)) fill('host');
+      }
+    }
+    var out=l.slice(0,8)+body+(kept.length?'?'+kept.join('&'):'')+(s.frag?'#'+s.frag:'');
+    return {out:out,kind:dialChanged?kind:'addronly',addr:addrChanged};
+  }
+
+  function render(configs,failed,o){
+    var out=[],bad=[],st={added:0,replaced:0,removed:0,same:0,pass:0,addronly:0,addr:0};
+    configs.forEach(function(l){
+      try{var r=dmApply(l,o);out.push(r.out);st[r.kind]++;if(r.addr)st.addr++;}
+      catch(e){bad.push('«'+(l.length>50?l.slice(0,47)+'…':l)+'» — '+e.message);}
+    });
+    failed.forEach(function(u){bad.push(u);});
+    dmOutput=out.join('\n');
+    dmOut.value=truncateForDisplay(dmOutput,12);
+    dmOcnt.textContent=fa(out.length)+' کانفیگ';
+    dmErrs.innerHTML=bad.map(function(t){return '<div class="er">'+esc(t)+'</div>';}).join('');
+    if(!out.length){
+      dmSum.textContent='هیچ کانفیگ معتبری پیدا نشد'+(bad.length?' · '+fa(bad.length)+' ناموفق':'');
+    }else{
+      var d=[];
+      if(st.added)d.push(fa(st.added)+' افزوده');
+      if(st.replaced)d.push(fa(st.replaced)+' جایگزین');
+      if(st.removed)d.push(fa(st.removed)+' حذف');
+      if(st.addr)d.push(fa(st.addr)+' آدرس تغییر کرد');
+      if(st.addronly)d.push(fa(st.addronly)+' فقط آدرس');
+      if(st.same)d.push(fa(st.same)+' بدون تغییر');
+      if(st.pass)d.push(fa(st.pass)+' عبور');
+      dmSum.textContent=fa(out.length)+' موفق'+(bad.length?' · '+fa(bad.length)+' ناموفق':'')+(d.length?' — '+d.join(' · '):'');
+    }
+    setBtns(out.length>0);dmRes.hidden=false;
+    dmRes.scrollIntoView({behavior:'smooth',block:'nearest'});
+  }
+
+  function run(){
+    if(dmRunning) return;
+    var raw=dmInp.value.trim(),mode=dmMode.value,val=dmVal.value.trim(),amode=dmAmode.value,adr='';
+    if(!raw){dmFlash('ورودی خالی است');dmInp.focus();return;}
+    if(mode!=='remove'){
+      if(!val){dmFlash('مقدار خالی است');dmVal.focus();return;}
+      if(/\s/.test(val)){dmFlash('فاصله مجاز نیست');dmVal.focus();return;}
+    }
+    if(amode==='dial'&&(mode==='remove'||!decoyDomain(val))){dmFlash('دامنهٔ Dial پیدا نشد');dmVal.focus();return;}
+    if(amode==='custom'){
+      adr=normAddr(dmAdr.value);
+      if(!adr){dmFlash('آدرس نامعتبر است');dmAdr.focus();return;}
+    }
+    var o={mode:mode,val:val,amode:amode,adr:adr};
+    var extracted=extract(raw);
+    var lines=raw.split(/\r?\n/).map(function(l){return l.trim();}).filter(Boolean);
+    var seenSub={},subs=[];
+    findSubUrls(lines).concat(extracted.subs).forEach(function(u){if(!seenSub[u]){seenSub[u]=1;subs.push(u);}});
+    var allConfigs=extracted.configs.slice(),failed=[],seenUrls={};
+    function uniq(a){var s={},r=[];a.forEach(function(x){if(!s[x]){s[x]=1;r.push(x);}});return r;}
+    var token=makeCancelToken();
+    clearTimeout(dmFlashT);
+    dmRunning=true;dmToken=token;
+    var saved=dmGoHtml;
+    if(subs.length){
+      dmGo.textContent='لغو ('+fa(subs.length)+' ساب)';
+      dmGo.classList.add('no');dmGo.classList.remove('bp');
+    }else{
+      dmGo.disabled=true;dmGo.textContent='در حال پردازش…';
+    }
+    Promise.resolve()
+    .then(function(){return subs.length?fetchSubsDeep(subs,SUB_FETCH_DEPTH,seenUrls,allConfigs,failed,token):null;})
+    .then(function(){
+      if(token.cancelled) failed.push('عملیات توسط کاربر لغو شد');
+      if(extracted.yamlDetected&&!allConfigs.length) failed.push('ورودی به فرمت YAML (Clash) شناسایی شد — در حال حاضر پشتیبانی نمی‌شود');
+      render(uniq(allConfigs),failed,o);
+    })
+    .catch(function(err){
+      render(uniq(extracted.configs),failed.concat([String(err&&err.message||err)]),o);
+    })
+    .then(function(){
+      dmGo.innerHTML=saved;dmGo.disabled=false;
+      dmGo.classList.remove('no');dmGo.classList.add('bp');
+      dmRunning=false;dmToken=null;
+    });
+  }
+
+  function addText(t){
+    dmInp.value=(dmInp.value.trim()?dmInp.value.trim()+'\n':'')+String(t||'').trim();updateCount();
+  }
+  function readFile(f){
+    var r=new FileReader();
+    r.onload=function(){addText(r.result);run();};
+    r.readAsText(f);
+  }
+
+  loadPrefs();syncUi();updateCount();
+  [dmMode,dmAmode].forEach(function(el){el.addEventListener('change',function(){syncUi();savePrefs();});});
+  dmVal.addEventListener('input',function(){syncUi();savePrefs();});
+  dmAdr.addEventListener('input',savePrefs);
+  dmInp.addEventListener('input',updateCount);
+  dmInp.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();run();}});
+  dmGo.addEventListener('click',function(){if(dmRunning){if(dmToken)dmToken.cancel();return;}run();});
+  $('dm-clr').addEventListener('click',function(){dmInp.value='';updateCount();dmInp.focus();flash(this,'پاک شد');});
+  $('dm-crs').addEventListener('click',clearOutput);
+  $('dm-pst').addEventListener('click',function(){
+    var btn=this;
+    if(!navigator.clipboard||!navigator.clipboard.readText){dmInp.focus();flash(btn,'Ctrl+V','no');return;}
+    navigator.clipboard.readText().then(function(t){
+      if(t){addText(t);flash(btn,'اضافه شد');}else flash(btn,'کلیپ‌بورد خالی','no');
+    }).catch(function(){dmInp.focus();flash(btn,'Ctrl+V','no');});
+  });
+  $('dm-fbt').addEventListener('click',function(){$('dm-fin').click();});
+  $('dm-fin').addEventListener('change',function(){var f=this.files&&this.files[0];this.value='';if(f)readFile(f);});
+  ['dragenter','dragover'].forEach(function(ev){dmDz.addEventListener(ev,function(e){e.preventDefault();dmInp.classList.add('drag');});});
+  ['dragleave','drop'].forEach(function(ev){dmDz.addEventListener(ev,function(e){e.preventDefault();dmInp.classList.remove('drag');});});
+  dmDz.addEventListener('drop',function(e){
+    var f=e.dataTransfer&&e.dataTransfer.files&&e.dataTransfer.files[0];
+    if(f){readFile(f);return;}
+    var t=e.dataTransfer&&e.dataTransfer.getData('text');
+    if(t){dmInp.value=t.trim();updateCount();run();}
+  });
+  dmCpy.addEventListener('click',function(){
+    var btn=this;if(!dmOutput)return;
+    copyText(dmOutput).then(function(ok){flash(btn,ok?'کپی شد':'ناموفق',ok?'ok':'no');});
+  });
+  dmDl.addEventListener('click',function(){
+    if(!dmOutput)return;
+    var blob=new Blob([dmOutput+'\n'],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob);
+    var a=document.createElement('a');a.href=url;a.download='dialmode-'+Date.now()+'.txt';
+    document.body.appendChild(a);a.click();document.body.removeChild(a);
+    setTimeout(function(){URL.revokeObjectURL(url);},1500);
+    flash(this,'ذخیره شد');
   });
 })();
 
